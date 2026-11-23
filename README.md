@@ -437,7 +437,7 @@ This project is built upon the following excellent projects:
 ## Star history
 
 <!-- star-history:start -->
-[![Star History](https://raw.githubusercontent.com/UNLINEARITY/Obsidian-CodeSpace/main/assets/star-history/star-history.png)](https://star-history.com/#UNLINEARITY/Obsidian-CodeSpace&Date)
+[![Star History](https://raw.githubusercontent.com/moses-y/Obsidian-CodeSpace/main/assets/star-history/star-history.png)](https://star-history.com/#moses-y/Obsidian-CodeSpace&Date)
 <!-- star-history:end -->
 
 ---
